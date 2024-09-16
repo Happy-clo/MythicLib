@@ -36,6 +36,8 @@ Version wrappers all have a different Maven modules, so just keep the one you're
 This method also allows you to directly use your server JAR as plugin dependency, simplifying dependency management.
 
 The official Phoenix repo contains MythicLib >1.5.2 builds, so you can work on a custom build of MMOItems or MMOCore without having to locally build MythicLib, if you're only considering minor edits.
+> [!CAUTION]  
+> This branch is only for personal development, study and research. Please do not use any attachments directly. The author is not responsible for any problems with the source attachments.
 # Statement
 
 > [!CAUTION]  
